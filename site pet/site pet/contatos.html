@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contato - Cachorrinho Feliz</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+    <!-- Cabeçalho -->
+    <header>
+        <div class="container">
+            <div class="logo">
+                <h1>Cachorrinho Feliz</h1>
+                <p>PetShop & Clínica Veterinária</p>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="/index.html">Início</a></li>
+                    <li><a href="/quem_somos.html">Quem Somos</a></li>
+                    <li><a href="/todos_os_produtos.html">Produtos</a></li>
+                    <li><a href="/contatos.html">Contato</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Contato -->
+    <section class="contato">
+        <div class="container">
+            <h2>Entre em Contato</h2>
+            
+            <div class="contato-content">
+                <!-- Informações de Contato -->
+                <div class="contato-info">
+                    <h3>📞 Fale Conosco</h3>
+                    
+                    <div class="info-item">
+                        <h4>📍 Endereço</h4>
+                        <p>Rua dos Animais, 123<br>Centro - Xanxere, SC<br>CEP: 89820-000</p>
+                    </div>
+                    
+                    <div class="info-item">
+                        <h4>📞 Telefones</h4>
+                        <p>(49) 99234-5678 - WhatsApp<br>(49) 3456-7890 - Fixo</p>
+                    </div>
+                    
+                    <div class="info-item">
+                        <h4>✉️ E-mail</h4>
+                        <p>contato@cachorrinho.com</p>
+                    </div>
+                    
+                    <div class="info-item">
+                        <h4>🕒 Horário</h4>
+                        <p>Segunda a Sexta: 8h às 18h<br>Sábado: 8h às 12h<br>Domingo: Fechado</p>
+                    </div>
+                </div>
+                
+                <!-- Formulário de Contato -->
+                <div class="formulario-contato">
+                    <h3>📝 Envie sua Mensagem</h3>
+                    <form id="form-contato">
+                        <div class="form-group">
+                            <label for="nome">Nome Completo:</label>
+                            <input type="text" id="nome" name="nome" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="telefone">Telefone:</label>
+                            <input type="tel" id="telefone" name="telefone" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="email">E-mail:</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="mensagem">Mensagem:</label>
+                            <textarea id="mensagem" name="mensagem" rows="5" placeholder="Conte-nos como podemos ajudar..." required></textarea>
+                        </div>
+                        
+                        <button type="submit" class="btn">Enviar Mensagem</button>
+                    </form>
+                </div>
+            </div>
+            
+            <!-- Mapa -->
+            <div class="mapa">
+                <h3>🗺️ Onde Estamos</h3>
+                <div class="mapa-container">
+                    <div class="mapa-placeholder">
+                        <p>📍 Rua dos Animais, 123 - Centro</p>
+                        <p>São Paulo - SP</p>
+                        <p>CEP: 01234-567</p>
+                        <br>
+                        <p>🅿️ Estacionamento gratuito</p>
+                        <p>🚍 Fácil acesso de ônibus</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Rodapé -->
+    <footer>
+        <div class="container">
+            <div class="footer-info">
+                <div class="footer-col">
+                    <h3>Cachorrinho Feliz</h3>
+                    <p>Cuidando do seu pet com amor desde 2010</p>
+                </div>
+                <div class="footer-col">
+                    <h3>Contato</h3>
+                    <p>Telefone: (49) 99234-5678</p>
+                    <p>Email: contato@cachorrinho.com</p>
+                </div>
+                <div class="footer-col">
+                    <h3>Horário de Funcionamento</h3>
+                    <p>Segunda a Sexta: 8h às 18h</p>
+                    <p>Sábado: 8h às 12h</p>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2025 Cachorrinho Feliz - Desenvolvido por Jucinei</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Validação do formulário
+        document.getElementById('form-contato').addEventListener('submit', function(e) {
+            e.preventDefault();
+            alert('Mensagem enviada com sucesso! Entraremos em contato em breve. 🐾');
+            this.reset();
+        });
+    </script>
+</body>
+</html>

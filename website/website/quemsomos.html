@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Quem Somos - Mussum</title>
+    <link
+      rel="stylesheet"
+      href="/bootstrap/bootstrap-5.3.8-dist/css/bootstrap.min.css"
+    />
+    <style>
+      body {
+        background-color: #fafafa;
+        color: #333;
+        font-family: "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      }
+
+      .header {
+        background: linear-gradient(90deg, #ffb347, #ffcc33);
+        color: #222;
+        text-shadow: 1px 1px 2px rgba(255, 255, 255, 0.6);
+        box-shadow: inset 0 -5px 0 rgba(0, 0, 0, 0.1);
+      }
+
+      .navbar {
+        background-color: #222;
+      }
+
+      .navbar-nav .nav-link:hover {
+        color: #ffcc33;
+        transform: translateY(-2px);
+      }
+
+      .content {
+        background-color: #fff;
+        border-radius: 10px;
+        padding: 30px;
+        margin-top: 40px;
+        box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+      }
+
+      h2 {
+        color: #444;
+        font-weight: 700;
+        margin-bottom: 20px;
+      }
+
+      footer {
+        background-color: #222;
+        color: #fff;
+        text-align: center;
+        padding: 15px;
+        margin-top: 50px;
+        font-size: 0.9rem;
+      }
+    </style>
+  </head>
+
+  <body>
+    <!-- Cabeçalho -->
+    <div class="header text-center p-5">
+      <h1>Quem Somos</h1>
+      <p>Um pouco sobre a turma do Mussum Ipsum, cacildis!</p>
+    </div>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark">
+      <div class="container">
+        <a class="navbar-brand fw-bold text-warning" href="/index.html">Mussum</a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNav"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav mx-auto">
+            <li class="nav-item"><a class="nav-link" href="/index.html">Home</a></li>
+            <li class="nav-item"><a class="nav-link active" href="/quemsomos.html">Quem somos</a></li>
+            <li class="nav-item"><a class="nav-link" href="/contatos.html">Contatos</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Conteúdo -->
+    <div class="container content">
+      <div class="row align-items-center">
+        <div class="col-md-6">
+          <img
+            src="/img/mussum7.jpeg"
+            alt="Mussum sorridente"
+            class="img-fluid rounded shadow-sm mb-4"
+          />
+        </div>
+        <div class="col-md-6">
+          <h2>Sobre Nós</h2>
+          <p>
+            Somos fãs de Mussum, o filósofo dos trago e rei das risadas.
+            Nosso objetivo é espalhar a sabedoria de frases como:
+            “Si o mundo tá muito paradis? Toma um mé que o mundo vai girarzis!”
+          </p>
+          <p>
+            Essa página celebra o legado do Trapalhão mais querido do Brasil,
+            com bom humor, alegria e aquela malemolência típica do carioca
+            da gema. Aqui, todo conteúdo é criado com amor, respeito e
+            muitas gargalhadas.
+          </p>
+        </div>
+      </div>
+
+      <hr class="my-5" />
+
+      <div class="text-center">
+        <h3>Nosso propósito</h3>
+        <p class="lead">
+          Trazer alegria e sabedoria “mussumística” para todas as gerações.
+          Afinal, rir ainda é o melhor remédio, né não cumpadi?
+        </p>
+      </div>
+    </div>
+
+    <!-- Rodapé -->
+    <footer>
+      <p>Desenvolvido por <strong>Jucinei Luiz Belo</strong></p>
+    </footer>
+
+    <script src="/bootstrap/bootstrap-5.3.8-dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>
